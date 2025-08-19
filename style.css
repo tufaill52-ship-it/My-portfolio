@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+header {
+  background: #222;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo {
+  font-size: 20px;
+}
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  height: 70vh;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero h1 {
+  font-size: 40px;
+}
+.hero button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  background: white;
+  color: #333;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.hero button:hover {
+  background: #ddd;
+}
+
+/* Sections */
+section {
+  padding: 40px;
+  text-align: center;
+}
+#skills ul {
+  list-style: none;
+  padding: 0;
+}
+#skills li {
+  background: #eee;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* Background image + overlay */
+  background: linear-gradient(rgba(53, 52, 52, 0.5), rgba(124, 103, 103, 0.5)), 
+              url(imagesphoto.jpg) no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
